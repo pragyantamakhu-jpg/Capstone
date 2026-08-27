@@ -1,0 +1,86 @@
+.settings-form {
+  width: min(100%, 560px);
+  margin: 0 auto;
+  padding: 48px 24px;
+  text-align: left;
+  box-sizing: border-box;
+}
+.settings-form h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+.settings-form__intro {
+  margin-bottom: 32px;
+}
+.settings-form__fields {
+  display: grid;
+  gap: 20px;
+}
+.settings-form__field {
+  display: grid;
+  gap: 6px;
+}
+.settings-form label,
+.settings-form legend {
+  color: var(--text-h);
+  font-size: 16px;
+  font-weight: 600;
+}
+.settings-form input,
+.settings-form select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+  box-sizing: border-box;
+}
+.settings-form input:focus-visible,
+.settings-form select:focus-visible,
+.settings-form button:focus-visible {
+  outline: 3px solid var(--accent-border);
+  outline-offset: 2px;
+}
+.settings-form input[aria-invalid="true"] {
+  border-color: #b42318;
+}
+.settings-form__error {
+  margin: 0;
+  color: #b42318;
+  font-size: 14px;
+}
+.settings-form__notifications {
+  display: grid;
+  gap: 12px;
+  margin: 28px 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+}
+.settings-form__notifications label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+}
+.settings-form__notifications input {
+  width: auto;
+  min-height: auto;
+}
+.settings-form button {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--accent);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.settings-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
